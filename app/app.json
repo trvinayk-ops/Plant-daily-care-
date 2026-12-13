@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Balcony Garden",
+    "slug": "balcony-garden",
+    "scheme": "balconygarden",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.vinay.balconygarden",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Take photos of your plants to identify them and check their health.",
+        "NSPhotoLibraryUsageDescription": "Choose plant photos from your gallery."
+      }
+    },
+    "android": {
+      "package": "com.vinay.balconygarden",
+      "adaptiveIcon": {
+        "backgroundColor": "#E3F1E1",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": ["CAMERA"],
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "single",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      ["expo-image-picker", { "cameraPermission": "Take photos of your plants to identify them and check their health.", "photosPermission": "Choose plant photos from your gallery." }],
+      "expo-notifications"
+    ],
+    "experiments": { "typedRoutes": false }
+  }
+}
